@@ -1,4 +1,4 @@
-# Puntos a tener en cuenta sobre la asignatura
+# Puntos clave de la asignatura
 
 ## P1
 Se desarrolla en la primera sesión para un primer contacto con Qt y OpenGl.
