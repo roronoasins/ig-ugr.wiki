@@ -12,7 +12,7 @@ Por dar un caso particular, en el exámen práctico realizado en mi grupo teniam
 [[https://github.com/roronoasins/ig-ugr/blob/master/wiki_media/p2_perfil.png|alt=octocat]]
 
 ## P3
-Lo importante es saber realizar traslaciones y rotaciones en el orden correcto. Mi ejemplo se basa en un brazo robótico sencillo (puede consultarse [aquí](https://github.com/roronoasins/ig-ugr/blob/master/p3/esqueleto_qt_alumnos_qtimer/base.cpp). Para animarlo hice un grafo sencillo empezando y terminando en el estado reposo.
+Lo importante es saber realizar traslaciones y rotaciones en el orden correcto. Mi ejemplo se basa en un brazo robótico sencillo (puede consultarse [aquí](https://github.com/roronoasins/ig-ugr/blob/master/p3/esqueleto_qt_alumnos_qtimer/base.cpp)). Para animarlo hice un grafo sencillo empezando y terminando en el estado reposo.
 
 ![robotic_arm_animation](https://github.com/roronoasins/ig-ugr/blob/master/wiki_media/robotic_arm.gif)
 
