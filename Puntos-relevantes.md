@@ -36,3 +36,20 @@ En el exámen hubo ejercicios como lo descrito:
 * Instanciar varias luces(según tipo) dadas por vectores, animar la rotación de una de ellas y otra rotarla mediante teclado
 * Hacer que un objeto tenga dos tipos de materiales(uno para triangulos pares otro para impares)
 * Modificar el tablero para que la textura aparezca en el primer cuadrante y con una rotación de -90º en el eje z(recalcular las texturas en base a esa condición).
+
+## P5
+Acciones de la cámara con ratón usando rueda del ratón(zoom) y movimiento(rotar).
+
+Usar dos tipos de proyecciones:
+* Perspectiva
+* Paralela
+
+Hacer selección de un triángulo de un objeto mediante lectura de pixel en un frame buffer distinto al que usamos para dibujar(offscreen) y así poder asignar un ID único a cada triángulo y poder seleccionarse de forma unequívoca.
+
+![pick](https://github.com/roronoasins/ig-ugr/blob/master/wiki_media/pick.png)
+
+En nuestro exámen tuvimos que:
+* Hacer traslacion mediante uso de una tecla y movimiento del ratón.
+* Hacer zoom mediante tecla y rueda del ratón.
+* Poder seleccionar hasta tres triángulos
+* Añadir rotación de la cámara sobre el eje z mediante uso de teclado.
